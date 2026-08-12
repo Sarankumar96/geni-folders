@@ -1,0 +1,4 @@
+﻿300 USD is 28632 INR
+const addNumbers = (a, b) => a + b;
+const result = addNumbers(5, 10);
+console.log(result);
